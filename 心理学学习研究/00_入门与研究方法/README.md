@@ -43,3 +43,16 @@
 - 选读目的：为阅读实证心理学研究补齐统计基础。
 - 官方文件：[下载 / 阅读](https://learningstatisticswithr.com/Learning-Statistics-with-R.pdf)
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
+
+<a id="psychology-life-zh19"></a>
+## 心理学与生活（第19版，中译本）
+
+- 原文：Psychology and Life, 19th edition
+- 作者：Richard J. Gerrig; Philip G. Zimbardo（依平台书目署名）
+- 原作年份：20世纪30年代首版；此处为第19版；类型：图书/教材。
+- 所链接版本：得到平台中文电子版，页面发行日期 2016-01-01；电子版出版方为北京新曲线出版咨询有限公司，译者明细依书内版权信息核对
+- 获取：[中文正版平台电子版 · 付费阅读/试读](https://www.dedao.cn/ebook/detail?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJG5b3OKpGkd4gmMLEJrYNQe9VvD8P4jLkK)
+- 来源：得到电子书 · 北京新曲线出版咨询有限公司
+- 授权与保存：平台列明出版方并提供购买及试读；完整阅读须按平台规则取得访问权，未核实开放转载或文件导出权限，仅保存入口。
+- 选读目的：提供普通心理学导论的中文教材入口，与开放教材对照选读。
+- 书目核对：2026-11-29。访问入口可能因地区、机构订阅或网站变更而变化。

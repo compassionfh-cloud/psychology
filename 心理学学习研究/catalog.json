@@ -328,7 +328,14 @@
       "purpose": "了解斯金纳如何组织行为分析体系。",
       "kind": "book",
       "rights": "官方 PDF 明示个人使用限制，禁止将文件转给其他人；仅保存官方链接。",
-      "download_url": "https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf"
+      "download_url": "https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf",
+      "alternative_editions": [
+        {
+          "label": "基金会 Extended Edition 官方付费 PDF",
+          "url": "https://www.bfskinner.org/product/science-and-human-behavior-extended-edition-pdf/",
+          "note": "与现有 2014 年旧版文件分开；页面附赠的是学习指南，不表示全书免费。商品页核对日期 2026-11-29。"
+        }
+      ]
     },
     {
       "id": "watson-manifesto",
@@ -630,6 +637,108 @@
       "purpose": "比较生态知觉取向与信息加工取向提出的问题。",
       "kind": "book",
       "rights": "出版社/授权书商提供电子版购买、机构访问或试读；未取得开放转载授权，仓库不保存全书。"
+    },
+    {
+      "id": "psychology-life-zh19",
+      "school": "general",
+      "title_zh": "心理学与生活（第19版，中译本）",
+      "title": "Psychology and Life, 19th edition",
+      "author": "Richard J. Gerrig; Philip G. Zimbardo（依平台书目署名）",
+      "original_year": "20世纪30年代首版；此处为第19版",
+      "edition": "得到平台中文电子版，页面发行日期 2016-01-01；电子版出版方为北京新曲线出版咨询有限公司，译者明细依书内版权信息核对",
+      "url": "https://www.dedao.cn/ebook/detail?id=xGM6Evn5byxq2PnXBz71AjZaol6R8WJG5b3OKpGkd4gmMLEJrYNQe9VvD8P4jLkK",
+      "provider": "得到电子书 · 北京新曲线出版咨询有限公司",
+      "access_label": "中文正版平台电子版 · 付费阅读/试读",
+      "purpose": "提供普通心理学导论的中文教材入口，与开放教材对照选读。",
+      "kind": "book",
+      "rights": "平台列明出版方并提供购买及试读；完整阅读须按平台规则取得访问权，未核实开放转载或文件导出权限，仅保存入口。",
+      "languages": [
+        "zh"
+      ],
+      "reviewed_on": "2026-11-29"
+    },
+    {
+      "id": "freud-introductory",
+      "school": "psychodynamic",
+      "title_zh": "精神分析引论",
+      "title": "A General Introduction to Psychoanalysis",
+      "author": "Sigmund Freud",
+      "original_year": "1916–1917",
+      "edition": "Project Gutenberg #38219；1920 年英文译本底本，版本及译者依所下载文件题头核对；不是 1933 年的 New Introductory Lectures",
+      "url": "https://www.gutenberg.org/ebooks/38219",
+      "provider": "Project Gutenberg",
+      "access_label": "免费全文 · EPUB/HTML/TXT；本次直接访问返回 503",
+      "purpose": "补充二十八讲原典的电子书入口，区别于此前收录的五讲论文。",
+      "kind": "book",
+      "rights": "Project Gutenberg 标明美国公版；保留其许可证。其他地区及不同译本需另核实；仓库只保存入口，脚本下载到本地。",
+      "gutenberg_id": 38219,
+      "reviewed_on": "2026-11-29",
+      "verification_sources": [
+        {
+          "title": "Project Gutenberg 官方书目（索引可核对题名与编号）",
+          "url": "https://www.gutenberg.org/ebooks/38219"
+        },
+        {
+          "title": "Wellcome：Joan Riviere 1922 年另一英译本，仅作版本对照，不与 Gutenberg 底本混同",
+          "url": "https://wellcomecollection.org/works/pdp3esp3"
+        }
+      ]
+    },
+    {
+      "id": "freud-new-introductory-zh",
+      "school": "psychodynamic",
+      "title_zh": "精神分析引论新编（汉译名著系列）",
+      "title": "New Introductory Lectures on Psycho-Analysis",
+      "author": "Sigmund Freud",
+      "original_year": 1933,
+      "edition": "商务印书馆中文电子版，得到平台发行日期 2011-05-01；公开页面未核实译者，阅读时应查版权页。与 1916–1917 年引论为不同著作",
+      "url": "https://www.dedao.cn/ebook/detail?id=vExPL6aYQPjadpoZxR5r6KDkbNJVO0o7XV084GeXyLElm92gnMA1zvB7qMKpBGkj",
+      "provider": "得到电子书 · 商务印书馆",
+      "access_label": "中文正版平台电子版 · 付费阅读/试读",
+      "purpose": "提供后期七讲的中文原著入口，与较早的二十八讲分开阅读。",
+      "kind": "book",
+      "rights": "平台明确列出商务印书馆为出版方并提供购买及试读；未核实开放转载或电子文件导出许可，仅保存合法访问入口。",
+      "languages": [
+        "zh"
+      ],
+      "reviewed_on": "2026-11-29",
+      "verification_sources": [
+        {
+          "title": "Wellcome：1933 年英文版本的馆藏与出版年核对",
+          "url": "https://wellcomecollection.org/works/vn4r5wzr"
+        },
+        {
+          "title": "商务印书馆：原著与新编分别列为不同书目",
+          "url": "https://www.cp.com.cn/book/search.dhtml?ztc=%E5%BC%95%E8%AE%BA"
+        }
+      ]
+    },
+    {
+      "id": "skinner-organisms",
+      "school": "behavior",
+      "title_zh": "有机体的行为：实验分析",
+      "title": "The Behavior of Organisms: An Experimental Analysis",
+      "author": "B. F. Skinner",
+      "original_year": 1938,
+      "edition": "B. F. Skinner Foundation 2021 年 Extended Edition PDF，增收 1988 年回顾文章、致 Fred S. Keller 的书信及 Bill Morse 前言",
+      "url": "https://www.bfskinner.org/product/the-behavior-of-organisms-extended-edition-pdf/",
+      "provider": "B. F. Skinner Foundation",
+      "access_label": "官方 PDF 增订版 · 付费获取",
+      "purpose": "补充操作性行为研究的一手专著，并区分原作和增订材料。",
+      "kind": "book",
+      "rights": "官方商品页提供付费 PDF；没有开放转载授权，仅保存官方购买入口。2018 年曾免费提供的历史版本不等同于当前增订版。",
+      "reviewed_on": "2026-11-29",
+      "verification_sources": [
+        {
+          "title": "基金会 2021 年增订版发布说明",
+          "url": "https://www.bfskinner.org/the-behavior-of-organisms-extended-edition/"
+        },
+        {
+          "title": "基金会原著出版书目",
+          "url": "https://www.bfskinner.org/publications/books"
+        }
+      ]
     }
-  ]
+  ],
+  "updated_on": "2026-11-29"
 }

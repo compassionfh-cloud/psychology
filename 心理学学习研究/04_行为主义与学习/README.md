@@ -42,6 +42,7 @@
 - 授权与保存：官方 PDF 明示个人使用限制，禁止将文件转给其他人；仅保存官方链接。
 - 选读目的：了解斯金纳如何组织行为分析体系。
 - 官方文件：[下载 / 阅读](https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf)
+- 其他版本：[基金会 Extended Edition 官方付费 PDF](https://www.bfskinner.org/product/science-and-human-behavior-extended-edition-pdf/)；与现有 2014 年旧版文件分开；页面附赠的是学习指南，不表示全书免费。商品页核对日期 2026-11-29。
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
 
 <a id="watson-manifesto"></a>
@@ -56,3 +57,18 @@
 - 授权与保存：大学档案提供在线全文；没有据此推定现代编排、译本或站点材料可任意转载。
 - 选读目的：把宣言中的研究主张与后续实验区分开。
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
+
+<a id="skinner-organisms"></a>
+## 有机体的行为：实验分析
+
+- 原文：The Behavior of Organisms: An Experimental Analysis
+- 作者：B. F. Skinner
+- 原作年份：1938；类型：图书/教材。
+- 所链接版本：B. F. Skinner Foundation 2021 年 Extended Edition PDF，增收 1988 年回顾文章、致 Fred S. Keller 的书信及 Bill Morse 前言
+- 获取：[官方 PDF 增订版 · 付费获取](https://www.bfskinner.org/product/the-behavior-of-organisms-extended-edition-pdf/)
+- 来源：B. F. Skinner Foundation
+- 授权与保存：官方商品页提供付费 PDF；没有开放转载授权，仅保存官方购买入口。2018 年曾免费提供的历史版本不等同于当前增订版。
+- 选读目的：补充操作性行为研究的一手专著，并区分原作和增订材料。
+- 书目核验资料：[基金会 2021 年增订版发布说明](https://www.bfskinner.org/the-behavior-of-organisms-extended-edition/)
+- 书目核验资料：[基金会原著出版书目](https://www.bfskinner.org/publications/books)
+- 书目核对：2026-11-29。访问入口可能因地区、机构订阅或网站变更而变化。

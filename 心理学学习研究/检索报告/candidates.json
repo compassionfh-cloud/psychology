@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-11-22T12:37:01+08:00",
-  "new_count": 112,
+  "checked_at": "2026-11-29T09:59:39+08:00",
+  "new_count": 1,
   "queries": [
     {
       "provider": "gutendex",
       "query": "psychology",
-      "status": "成功，返回 32 条"
+      "status": "失败：HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "provider": "gutendex",
       "query": "Freud",
-      "status": "失败：timeout: The read operation timed out"
+      "status": "失败：HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "provider": "gutendex",
       "query": "Titchener",
-      "status": "失败：timeout: The read operation timed out"
+      "status": "失败：HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "provider": "gutendex",
@@ -680,17 +680,17 @@
       ],
       "first_publish_year": 1946,
       "languages": [
-        "mar",
-        "fre",
-        "chi",
-        "und",
-        "ger",
         "tam",
+        "chi",
         "afr",
-        "spa",
+        "ita",
+        "ger",
+        "und",
         "srp",
+        "spa",
         "eng",
-        "ita"
+        "mar",
+        "fre"
       ],
       "url": "https://openlibrary.org/works/OL1268413W",
       "access_metadata": {
@@ -1005,8 +1005,8 @@
       ],
       "first_publish_year": 1962,
       "languages": [
-        "eng",
-        "fre"
+        "fre",
+        "eng"
       ],
       "url": "https://openlibrary.org/works/OL1807535W",
       "access_metadata": {
@@ -1025,8 +1025,8 @@
       ],
       "first_publish_year": 1959,
       "languages": [
-        "und",
-        "eng"
+        "eng",
+        "und"
       ],
       "url": "https://openlibrary.org/works/OL1807537W",
       "access_metadata": {
@@ -1328,7 +1328,7 @@
       "provider": "Open Library metadata",
       "title": "A way of being",
       "authors": [
-        "Rogers, Carl R."
+        "Carl R. Rogers"
       ],
       "first_publish_year": 1980,
       "languages": [
@@ -1580,8 +1580,8 @@
       ],
       "first_publish_year": 1999,
       "languages": [
-        "eng",
-        "spa"
+        "spa",
+        "eng"
       ],
       "url": "https://openlibrary.org/works/OL2903421W",
       "access_metadata": {
@@ -1995,6 +1995,25 @@
       "first_seen": "2026-11-22"
     },
     {
+      "id": "openlibrary:/works/OL6910501W",
+      "provider": "Open Library metadata",
+      "title": "Concepts and Conceptual Development",
+      "authors": [
+        "Ulric Neisser"
+      ],
+      "first_publish_year": 1987,
+      "languages": [
+        "eng"
+      ],
+      "url": "https://openlibrary.org/works/OL6910501W",
+      "access_metadata": {
+        "ebook_access": "no_ebook"
+      },
+      "query": "Ulric Neisser",
+      "review_status": "待核验：书目或借阅状态不构成转载授权",
+      "first_seen": "2026-11-29"
+    },
+    {
       "id": "openlibrary:/works/OL6910502W",
       "provider": "Open Library metadata",
       "title": "The Perceived Self",
@@ -2077,13 +2096,13 @@
         "E. E. Cummings",
         "Walter De la Mare",
         "Paul Laurence Dunbar",
-        "T. S. Eliot",
+        "Thomas Stearns Eliot",
         "Robert Frost",
         "Chief Dan George",
         "William Gibson",
         "O. Henry",
         "Thor Heyerdahl",
-        "Όμηρος",
+        "Ὅμηρος",
         "Langston Hughes",
         "James Hurst",
         "James Weldon Johnson",
@@ -2154,8 +2173,8 @@
       ],
       "first_publish_year": 1969,
       "languages": [
-        "fre",
-        "eng"
+        "eng",
+        "fre"
       ],
       "url": "https://openlibrary.org/works/OL8200920W",
       "access_metadata": {
@@ -2174,8 +2193,8 @@
       ],
       "first_publish_year": 1997,
       "languages": [
-        "spa",
-        "eng"
+        "eng",
+        "spa"
       ],
       "url": "https://openlibrary.org/works/OL8257090W",
       "access_metadata": {

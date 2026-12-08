@@ -77,6 +77,25 @@ class LibraryTests(unittest.TestCase):
             self.assertEqual(data['new_count'], 1)
             self.assertEqual(len(data['items']), 1)
 
+    def test_refresh_preserves_dated_human_review(self):
+        with tempfile.TemporaryDirectory() as directory:
+            record = {'id': 'gutenberg:42', 'title': 'Reviewed', 'authors': [],
+                      'url': 'https://www.gutenberg.org/ebooks/42', 'provider': 'Project Gutenberg',
+                      'first_seen': '2026-11-22', 'review_status': '已人工核验',
+                      'reviewed_on': '2026-12-08', 'catalog_id': 'reviewed-book'}
+            path = Path(directory) / 'candidates.json'
+            path.write_text(json.dumps({'items': [record]}), encoding='utf-8')
+            result = {'results': [{'id': 42, 'title': 'Reviewed', 'authors': [], 'copyright': False}]}
+            with patch.object(search, 'fetch_json', return_value=result), patch.object(search.time, 'sleep'):
+                status = search.run(argparse.Namespace(output=directory, max_queries=1))
+            data = json.loads(path.read_text())
+            self.assertEqual(status, 0)
+            self.assertEqual(data['new_count'], 0)
+            self.assertEqual(data['items'][0]['review_status'], '已人工核验')
+            self.assertEqual(data['items'][0]['reviewed_on'], '2026-12-08')
+            self.assertEqual(data['items'][0]['catalog_id'], 'reviewed-book')
+            self.assertEqual(data['items'][0]['first_seen'], '2026-11-22')
+
     def test_download_rejects_html_and_incomplete_epubs(self):
         with self.assertRaises(zipfile.BadZipFile):
             download.validate_epub(b'<html>error response</html>')

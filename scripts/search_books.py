@@ -65,7 +65,7 @@ def write_report(directory, payload):
              "## 本次来源状态", "", "| 来源 / 查询 | 结果 |", "| --- | --- |"]
     for status in payload["queries"]:
         lines.append(f"| {safe_text(status['provider'])} / {safe_text(status['query'])} | {safe_text(status['status'])} |")
-    lines += ["", "## 待核验书目", "", "| 书目 | 作者 | 来源 | 审核状态 |", "| --- | --- | --- | --- |"]
+    lines += ["", "## 检索书目与审核状态", "", "| 书目 | 作者 | 来源 | 审核状态 |", "| --- | --- | --- | --- |"]
     for b in payload["items"]:
         lines.append(f"| [{safe_text(b['title'])}]({b['url']}) | {safe_text('; '.join(b['authors']))} | {safe_text(b['provider'])} | {safe_text(b['review_status'])} |")
     (directory / "最新候选.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -93,7 +93,12 @@ def run(args):
             found = list(candidates(provider, result, query["search"]))[:32]
             for b in found:
                 if b["id"] in merged:
-                    b["first_seen"] = merged[b["id"]].get("first_seen", "unknown")
+                    existing = merged[b["id"]]
+                    b["first_seen"] = existing.get("first_seen", "unknown")
+                    # Refresh source metadata without discarding a dated human review.
+                    for field in ("review_status", "reviewed_on", "catalog_id", "verification_sources"):
+                        if field in existing:
+                            b[field] = existing[field]
                 else:
                     b["first_seen"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
                 merged[b["id"]] = b

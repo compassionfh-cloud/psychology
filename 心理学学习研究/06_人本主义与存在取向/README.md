@@ -68,3 +68,19 @@
 - 授权与保存：大学档案提供在线全文；没有据此推定现代编排、译本或站点材料可任意转载。
 - 选读目的：作为人本主义治疗原文的简短入口。
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
+
+<a id="rogers-client-centered"></a>
+## 来访者中心治疗
+
+- 原文：Client-Centered Therapy: Its Current Practice, Implications, and Theory
+- 作者：Carl R. Rogers
+- 原作年份：1951；类型：图书/教材。
+- 所链接版本：Hachette UK 官方 ebook，商品标题为 Client Centered Therapy (New Ed)，ISBN 9781780337067，页面发行日期 2012-03-01；所购文件底本与增补内容依版权页核对
+- 获取：[出版社电子版 · 付费获取](https://www.hachette.co.uk/titles/carl-rogers/client-centered-therapy-new-ed/9781780337067/)
+- 来源：Hachette UK
+- 授权与保存：出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。
+- 选读目的：补充人本主义治疗取向的系统原著，与已收录论文及 On Becoming a Person 配套选读。
+- 书目核验资料：[Hachette UK 官方 ebook 商品页](https://www.hachette.co.uk/titles/carl-rogers/client-centered-therapy-new-ed/9781780337067/)
+- 书目核验资料：[大学馆藏中译本书目（仅作译名对照）](https://opac.uibe.edu.cn/opac/book/a43479c7e4b56a64513795b84cd0fbd3)
+- 书目核验资料：[NCBI Bookshelf 学术参考文献所列 1951 年原作](https://www.ncbi.nlm.nih.gov/books/NBK216782/)
+- 书目核对：2026-12-08。访问入口可能因地区、机构订阅或网站变更而变化。

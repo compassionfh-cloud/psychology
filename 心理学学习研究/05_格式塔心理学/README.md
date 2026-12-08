@@ -42,3 +42,18 @@
 - 授权与保存：大学档案提供在线全文；没有据此推定现代编排、译本或站点材料可任意转载。
 - 选读目的：对照具体现象分析组织规律。
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
+
+<a id="kohler-mentality-apes"></a>
+## 猿猴的智慧
+
+- 原文：The Mentality of Apes
+- 作者：Wolfgang Köhler
+- 原作年份：1917（德文）；1925（英译）；类型：图书/教材。
+- 所链接版本：Routledge 重印英文版，商品页标 Copyright 1925 并提供 Taylor & Francis 电子版机构获取入口；1925 年英译者为 Ella Winter，具体重印版页码依文件核对
+- 获取：[出版社电子版 · 付费/机构访问](https://www.routledge.com/The-Mentality-of-Apes/Khler-Wolfgang/p/book/9781315009452)
+- 来源：Routledge / Taylor & Francis
+- 授权与保存：出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。
+- 选读目的：补充格式塔取向的动物问题解决原著，与桑代克、巴甫洛夫选读作方法比较。
+- 书目核验资料：[Routledge 官方书目与电子版入口](https://www.routledge.com/The-Mentality-of-Apes/Khler-Wolfgang/p/book/9781315009452)
+- 书目核验资料：[Nature 1925 年同期书评所列英译版本信息](https://www.nature.com/articles/116351a0)
+- 书目核对：2026-12-08。访问入口可能因地区、机构订阅或网站变更而变化。

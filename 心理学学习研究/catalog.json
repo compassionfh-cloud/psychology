@@ -738,7 +738,156 @@
           "url": "https://www.bfskinner.org/publications/books"
         }
       ]
+    },
+    {
+      "id": "kohler-mentality-apes",
+      "school": "gestalt",
+      "title_zh": "猿猴的智慧",
+      "title": "The Mentality of Apes",
+      "author": "Wolfgang Köhler",
+      "original_year": "1917（德文）；1925（英译）",
+      "edition": "Routledge 重印英文版，商品页标 Copyright 1925 并提供 Taylor & Francis 电子版机构获取入口；1925 年英译者为 Ella Winter，具体重印版页码依文件核对",
+      "url": "https://www.routledge.com/The-Mentality-of-Apes/Khler-Wolfgang/p/book/9781315009452",
+      "provider": "Routledge / Taylor & Francis",
+      "access_label": "出版社电子版 · 付费/机构访问",
+      "purpose": "补充格式塔取向的动物问题解决原著，与桑代克、巴甫洛夫选读作方法比较。",
+      "verification_sources": [
+        {
+          "title": "Routledge 官方书目与电子版入口",
+          "url": "https://www.routledge.com/The-Mentality-of-Apes/Khler-Wolfgang/p/book/9781315009452"
+        },
+        {
+          "title": "Nature 1925 年同期书评所列英译版本信息",
+          "url": "https://www.nature.com/articles/116351a0"
+        }
+      ],
+      "kind": "book",
+      "rights": "出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。",
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-08"
+    },
+    {
+      "id": "rogers-client-centered",
+      "school": "humanistic",
+      "title_zh": "来访者中心治疗",
+      "title": "Client-Centered Therapy: Its Current Practice, Implications, and Theory",
+      "author": "Carl R. Rogers",
+      "original_year": 1951,
+      "edition": "Hachette UK 官方 ebook，商品标题为 Client Centered Therapy (New Ed)，ISBN 9781780337067，页面发行日期 2012-03-01；所购文件底本与增补内容依版权页核对",
+      "url": "https://www.hachette.co.uk/titles/carl-rogers/client-centered-therapy-new-ed/9781780337067/",
+      "provider": "Hachette UK",
+      "access_label": "出版社电子版 · 付费获取",
+      "purpose": "补充人本主义治疗取向的系统原著，与已收录论文及 On Becoming a Person 配套选读。",
+      "verification_sources": [
+        {
+          "title": "Hachette UK 官方 ebook 商品页",
+          "url": "https://www.hachette.co.uk/titles/carl-rogers/client-centered-therapy-new-ed/9781780337067/"
+        },
+        {
+          "title": "大学馆藏中译本书目（仅作译名对照）",
+          "url": "https://opac.uibe.edu.cn/opac/book/a43479c7e4b56a64513795b84cd0fbd3"
+        },
+        {
+          "title": "NCBI Bookshelf 学术参考文献所列 1951 年原作",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK216782/"
+        }
+      ],
+      "kind": "book",
+      "rights": "出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。",
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-08"
+    },
+    {
+      "id": "beck-emotional-disorders",
+      "school": "cbt",
+      "title_zh": "认知疗法与情绪障碍",
+      "title": "Cognitive Therapy and the Emotional Disorders",
+      "author": "Aaron T. Beck",
+      "original_year": 1976,
+      "edition": "Penguin Random House / Plume 页面提供 Ebook 格式，版次元数据列 1979-10-01；此日期不作为电子文件制作年份。默认纸本 ISBN 不冒充电子版 ISBN",
+      "url": "https://www.penguinrandomhouse.com/books/307383/cognitive-therapy-and-the-emotional-disorders-by-aaron-t-beck/",
+      "provider": "Penguin Random House / Plume",
+      "access_label": "出版社电子版 · 付费获取",
+      "purpose": "补充贝克在 1976 年的原著入口，与 1979 年 Cognitive Therapy of Depression 分开记录。",
+      "verification_sources": [
+        {
+          "title": "出版社官方书目与 Ebook 格式",
+          "url": "https://www.penguinrandomhouse.com/books/307383/cognitive-therapy-and-the-emotional-disorders-by-aaron-t-beck/"
+        },
+        {
+          "title": "Beck Institute 作者出版目录（原作年份核对）",
+          "url": "https://beckinstitute.org/wp-content/uploads/2021/06/Publications-by-Aaron-T.-Beck-MD.pdf"
+        }
+      ],
+      "kind": "book",
+      "rights": "出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。",
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-08"
+    },
+    {
+      "id": "bowlby-attachment",
+      "school": "development",
+      "title_zh": "依恋（《依恋与丧失》第1卷）",
+      "title": "Attachment (Attachment and Loss, Volume 1)",
+      "author": "John Bowlby",
+      "original_year": 1969,
+      "edition": "Basic Books / Hachette Book Group Second Edition 电子版，ISBN 9780786722730，平台发行日期 2008-08-01；此为三卷本的第1卷，所用修订底本年份依版权页核对",
+      "url": "https://www.hachettebookgroup.com/titles/john-bowlby/attachment/9780786722730/",
+      "provider": "Basic Books / Hachette Book Group",
+      "access_label": "出版社电子版 · 付费获取",
+      "purpose": "补充依恋理论的一手专著，并明确所链接文件不包含三卷全套。",
+      "verification_sources": [
+        {
+          "title": "Hachette 官方电子版商品页",
+          "url": "https://www.hachettebookgroup.com/titles/john-bowlby/attachment/9780786722730/"
+        },
+        {
+          "title": "Wellcome：1969 年第1卷书目",
+          "url": "https://wellcomecollection.org/works/t4a5bjyp"
+        }
+      ],
+      "kind": "book",
+      "rights": "出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。",
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-08"
+    },
+    {
+      "id": "piaget-moral-judgment",
+      "school": "development",
+      "title_zh": "儿童的道德判断",
+      "title": "The Moral Judgment of the Child",
+      "author": "Jean Piaget",
+      "original_year": 1932,
+      "edition": "Routledge 英文重印版；页面同时列 Copyright 1932 和重印介绍 First Published in 1999，分别记录原作与重印元数据；具体译者和文件年份依版权页核对",
+      "url": "https://www.routledge.com/The-Moral-Judgment-Of-The-Child/Piaget/p/book/9780415849623",
+      "provider": "Routledge / Taylor & Francis",
+      "access_label": "出版社电子版 · 付费/机构访问",
+      "purpose": "将本周新检索到的法文原作书目与可核实的英文电子版入口关联，用于发展心理学原典选读。",
+      "verification_sources": [
+        {
+          "title": "Routledge 官方书目与电子版入口",
+          "url": "https://www.routledge.com/The-Moral-Judgment-Of-The-Child/Piaget/p/book/9780415849623"
+        },
+        {
+          "title": "Open Library 新发现的法文原作书目",
+          "url": "https://openlibrary.org/works/OL1303722W"
+        }
+      ],
+      "kind": "book",
+      "rights": "出版社提供电子版购买或机构访问；未核实开放转载许可，仓库仅保存书目与合法获取入口，不保存全书。",
+      "languages": [
+        "en"
+      ],
+      "reviewed_on": "2026-12-08"
     }
   ],
-  "updated_on": "2026-11-29"
+  "updated_on": "2026-12-08"
 }

@@ -23,8 +23,8 @@
 - 原文：Thought and Language
 - 作者：Lev S. Vygotsky
 - 原作年份：1934；类型：图书/教材。
-- 所链接版本：MIT Press 2012 revised and expanded edition；Alex Kozulin 编辑
-- 获取：[出版社电子版 · 购买](https://mitpress.mit.edu/9780262517713/thought-and-language/)
+- 所链接版本：MIT Press 2012 revised and expanded edition；电子书 ISBN 9780262304917，Alex Kozulin 编辑
+- 获取：[出版社电子版 · 购买](https://mitpress.mit.edu/9780262304917/thought-and-language/)
 - 来源：MIT Press
 - 授权与保存：出版社/授权书商提供电子版购买、机构访问或试读；未取得开放转载授权，仓库不保存全书。
 - 选读目的：注意原作、1962 年英译和后续修订版的区别。

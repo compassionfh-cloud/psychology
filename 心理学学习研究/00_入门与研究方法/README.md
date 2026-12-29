@@ -24,9 +24,9 @@
 - 作者：Rajiv S. Jhangiani; I-Chant A. Chiang; Paul C. Price
 - 原作年份：2015；类型：图书/教材。
 - 所链接版本：BCcampus, 2nd Canadian edition
-- 获取：[开放教材 · 网页及下载](https://opentextbc.ca/researchmethods/)
+- 获取：[开放教材 · 网页及下载](https://pressbooks.bccampus.ca/rmethodspsych/)
 - 来源：BCcampus Open Education
-- 授权与保存：开放教材；具体署名与 Creative Commons 许可依所下载版本版权页核对。
+- 授权与保存：BCcampus 2015 年第2加拿大版版权页标注 CC BY-NC-SA 4.0，另有注明的素材除外。
 - 选读目的：学习研究问题、变量、实验设计与结果报告。
 - 书目核对：2026-11-22。访问入口可能因地区、机构订阅或网站变更而变化。
 

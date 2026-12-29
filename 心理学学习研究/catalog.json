@@ -105,12 +105,12 @@
       "author": "Rajiv S. Jhangiani; I-Chant A. Chiang; Paul C. Price",
       "original_year": 2015,
       "edition": "BCcampus, 2nd Canadian edition",
-      "url": "https://opentextbc.ca/researchmethods/",
+      "url": "https://pressbooks.bccampus.ca/rmethodspsych/",
       "provider": "BCcampus Open Education",
       "access_label": "开放教材 · 网页及下载",
       "purpose": "学习研究问题、变量、实验设计与结果报告。",
       "kind": "book",
-      "rights": "开放教材；具体署名与 Creative Commons 许可依所下载版本版权页核对。"
+      "rights": "BCcampus 2015 年第2加拿大版版权页标注 CC BY-NC-SA 4.0，另有注明的素材除外。"
     },
     {
       "id": "navarro-statistics",
@@ -322,7 +322,7 @@
       "author": "B. F. Skinner",
       "original_year": 1953,
       "edition": "B. F. Skinner Foundation 提供的 2014 年 PDF 版本",
-      "url": "https://www.bfskinner.org/publications/books",
+      "url": "https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf",
       "provider": "B. F. Skinner Foundation",
       "access_label": "官方 PDF 全文入口 · 限个人使用",
       "purpose": "了解斯金纳如何组织行为分析体系。",
@@ -539,8 +539,8 @@
       "title": "Thought and Language",
       "author": "Lev S. Vygotsky",
       "original_year": 1934,
-      "edition": "MIT Press 2012 revised and expanded edition；Alex Kozulin 编辑",
-      "url": "https://mitpress.mit.edu/9780262517713/thought-and-language/",
+      "edition": "MIT Press 2012 revised and expanded edition；电子书 ISBN 9780262304917，Alex Kozulin 编辑",
+      "url": "https://mitpress.mit.edu/9780262304917/thought-and-language/",
       "provider": "MIT Press",
       "access_label": "出版社电子版 · 购买",
       "purpose": "注意原作、1962 年英译和后续修订版的区别。",
@@ -736,6 +736,13 @@
         {
           "title": "基金会原著出版书目",
           "url": "https://www.bfskinner.org/publications/books"
+        }
+      ],
+      "alternative_editions": [
+        {
+          "label": "基金会网站仍可访问的旧版 PDF",
+          "url": "https://www.bfskinner.org/wp-content/uploads/2016/02/BoO.pdf",
+          "note": "重现原作第7次印刷本并含1966年前言，与2021年增订版不同；版权页保留所有权利，未核实转载许可。"
         }
       ]
     },

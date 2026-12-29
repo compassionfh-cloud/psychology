@@ -37,7 +37,7 @@
 - 作者：B. F. Skinner
 - 原作年份：1953；类型：图书/教材。
 - 所链接版本：B. F. Skinner Foundation 提供的 2014 年 PDF 版本
-- 获取：[官方 PDF 全文入口 · 限个人使用](https://www.bfskinner.org/publications/books)
+- 获取：[官方 PDF 全文入口 · 限个人使用](https://www.bfskinner.org/wp-content/uploads/2014/02/ScienceHumanBehavior.pdf)
 - 来源：B. F. Skinner Foundation
 - 授权与保存：官方 PDF 明示个人使用限制，禁止将文件转给其他人；仅保存官方链接。
 - 选读目的：了解斯金纳如何组织行为分析体系。
@@ -69,6 +69,7 @@
 - 来源：B. F. Skinner Foundation
 - 授权与保存：官方商品页提供付费 PDF；没有开放转载授权，仅保存官方购买入口。2018 年曾免费提供的历史版本不等同于当前增订版。
 - 选读目的：补充操作性行为研究的一手专著，并区分原作和增订材料。
+- 其他版本：[基金会网站仍可访问的旧版 PDF](https://www.bfskinner.org/wp-content/uploads/2016/02/BoO.pdf)；重现原作第7次印刷本并含1966年前言，与2021年增订版不同；版权页保留所有权利，未核实转载许可。
 - 书目核验资料：[基金会 2021 年增订版发布说明](https://www.bfskinner.org/the-behavior-of-organisms-extended-edition/)
 - 书目核验资料：[基金会原著出版书目](https://www.bfskinner.org/publications/books)
 - 书目核对：2026-11-29。访问入口可能因地区、机构订阅或网站变更而变化。

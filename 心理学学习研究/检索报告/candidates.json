@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T15:44:19+08:00",
-  "new_count": 1,
+  "checked_at": "2026-12-29T11:52:25+08:00",
+  "new_count": 0,
   "queries": [
     {
       "provider": "gutendex",
@@ -680,17 +680,17 @@
       ],
       "first_publish_year": 1946,
       "languages": [
+        "und",
+        "mar",
+        "fre",
         "eng",
         "ger",
         "tam",
-        "spa",
-        "ita",
-        "chi",
-        "afr",
-        "und",
         "srp",
-        "fre",
-        "mar"
+        "afr",
+        "spa",
+        "chi",
+        "ita"
       ],
       "url": "https://openlibrary.org/works/OL1268413W",
       "access_metadata": {
@@ -843,8 +843,8 @@
       ],
       "first_publish_year": 1969,
       "languages": [
-        "spa",
         "fre",
+        "spa",
         "eng"
       ],
       "url": "https://openlibrary.org/works/OL1303745W",
@@ -880,11 +880,18 @@
       "provider": "Open Library metadata",
       "title": "Représentation du monde chez l'enfant",
       "authors": [
+        "Jean Piaget",
+        "Joan Tomlinson",
+        "Andrew Tomlinson",
+        "JEAN PIAGET",
+        "J. Piaget",
+        "Jacques Voneche",
         "Jean Piaget"
       ],
       "first_publish_year": 1929,
       "languages": [
-        "eng"
+        "eng",
+        "fre"
       ],
       "url": "https://openlibrary.org/works/OL1303751W",
       "access_metadata": {
@@ -1369,7 +1376,7 @@
       ],
       "url": "https://openlibrary.org/works/OL2354087W",
       "access_metadata": {
-        "ebook_access": "printdisabled"
+        "ebook_access": "borrowable"
       },
       "query": "Carl Rogers",
       "review_status": "待核验：书目或借阅状态不构成转载授权",
@@ -1511,7 +1518,7 @@
     {
       "id": "openlibrary:/works/OL24557376W",
       "provider": "Open Library metadata",
-      "title": "Man's Search for Meaning adapted for Young Adults [adaptation]",
+      "title": "Man's Search for Meaning adapted for Young Adults",
       "authors": [
         "Viktor Emil Frankl"
       ],
